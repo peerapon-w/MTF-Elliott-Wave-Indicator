@@ -62,10 +62,30 @@ Pine Script Indicator สำหรับ TradingView ที่ใช้ในก
 
 ## การใช้งาน
 
+### เวอร์ชันมาตรฐาน
 1. **ติดตั้งใน TradingView**:
    - เปิด Pine Editor
    - คัดลอกโค้ดจาก `mtf_elliott_wave_indicator.pine`
    - กด Add to Chart
+
+### เวอร์ชันปรับปรุง (Enhanced)
+1. **ติดตั้งใน TradingView**:
+   - เปิด Pine Editor
+   - คัดลอกโค้ดจาก `mtf_elliott_wave_enhanced.pine`
+   - กด Add to Chart
+
+### ความแตกต่างระหว่างเวอร์ชัน
+
+| ฟีเจอร์ | เวอร์ชันมาตรฐาน | เวอร์ชัน Enhanced |
+|---------|----------------|-------------------|
+| ZigZag Pivot Detection | ✅ พื้นฐาน | ✅ + ATR Noise Filter |
+| Elliott Wave Rules | ✅ พื้นฐาน | ✅ + Fibonacci Validation |
+| Retracement Analysis | ❌ | ✅ Wave 2/4 Validation |
+| Technical Indicators | ✅ RSI เท่านั้น | ✅ RSI + MACD + BB + Volume |
+| Support/Resistance | ❌ | ✅ Pivot High/Low Analysis |
+| Scoring System | ✅ แบบง่าย | ✅ Weighted Scoring |
+| Panel Display | ✅ พื้นฐาน | ✅ + Quality Metrics |
+| Alerts | ✅ พื้นฐาน | ✅ + Quality Alerts |
 
 2. **ปรับแต่งการตั้งค่า**:
    - ตั้งค่า ZigZag parameters ตามความเหมาะสม
